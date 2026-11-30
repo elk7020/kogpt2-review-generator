@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-30",
+  "inputs": [
+    "1",
+    "0",
+    "q"
+  ],
+  "seeds": [
+    42,
+    42
+  ],
+  "generation_settings": "unchanged",
+  "cpu_threads": 4,
+  "records": [
+    {
+      "condition": 1,
+      "seed": 42,
+      "reviews": [
+        "오랜만에 나온 명작 드라마 한편. 끝까지는 공포였으면...",
+        "오랜만에 나온 명작중의 명작이네요. 너무 재밌게 봤어요",
+        "오랜만에 나온 명작입니다. ᄒᄒ 재미있게 잘봤어요!",
+        "오랜만에 나온 명작.. 다시 한번 느끼게 해주는 영화였다!",
+        "오랜만에 나온 명작.. 푸욱 빠져들게 하는 영화"
+      ]
+    },
+    {
+      "condition": 0,
+      "seed": 42,
+      "reviews": [
+        "쓰레기 ᄏᄏ. ᄉᄇ 개노잼이다",
+        "쓰레기 퀄리티 개 똥폼 영화. 평점 10점을 주고싶다.",
+        "쓰레기  !이걸 보느니 차라리 어설픈 액션영화 찾아보는게 훨씬 무섭겠다",
+        "쓰레기 .. 악쓰레기영화",
+        "쓰레기 .. 그저그런 영화..."
+      ]
+    }
+  ],
+  "capture_method": "Original CLI executed through runpy; scripted inputs and logging only. Loading output cleared from console before first input."
+}
