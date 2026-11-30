@@ -1,0 +1,75 @@
+{
+  "date": "2026-11-29",
+  "device": "cpu",
+  "cpu_threads": 4,
+  "generation": {
+    "samples": 100,
+    "per_condition": {
+      "1": 50,
+      "0": 50
+    },
+    "starter": "empty",
+    "seeds": [
+      1000,
+      1001,
+      1002,
+      1003,
+      1004,
+      1005,
+      1006,
+      1007,
+      1008,
+      1009
+    ],
+    "batches": 20,
+    "samples_per_batch": 5,
+    "seconds_mean": 2.2105337700001657,
+    "seconds_median": 2.066779700000552,
+    "seconds_min": 1.1070489999983693,
+    "seconds_max": 4.222345500000301,
+    "exact_duplicate_extra_count": 0,
+    "exact_training_match_count": 1
+  },
+  "heldout": {
+    "source": "https://raw.githubusercontent.com/e9t/nsmc/master/ratings_test.txt",
+    "file_sha256": "8ac9f64052f11dbf6ae0acb5e038f03d90a76f0eda7820cfb3a92d02edfcebda",
+    "sample_seed": 20261129,
+    "max_tokens": 64,
+    "selection": "200 per label, remove exact text matches to full training file and test duplicates",
+    "excluded_overlap_or_duplicate": 1636,
+    "all": {
+      "reviews": 400,
+      "scored_tokens": 7832,
+      "loss_nats_per_token": 4.016919048010268,
+      "perplexity": 55.52975748751202,
+      "flipped_loss": 4.155705081795526,
+      "flipped_perplexity": 63.79693074800632,
+      "correct_condition_preferred": 348
+    },
+    "negative": {
+      "reviews": 200,
+      "scored_tokens": 3816,
+      "loss_nats_per_token": 4.057438363569088,
+      "perplexity": 57.82599202249718,
+      "flipped_loss": 4.189461540875945,
+      "flipped_perplexity": 65.98724995576953,
+      "correct_condition_preferred": 173
+    },
+    "positive": {
+      "reviews": 200,
+      "scored_tokens": 4016,
+      "loss_nats_per_token": 3.978417626652585,
+      "perplexity": 53.432417264366535,
+      "flipped_loss": 4.123629721274889,
+      "flipped_perplexity": 61.783091164534206,
+      "correct_condition_preferred": 175
+    }
+  },
+  "limitations": [
+    "Single checkpoint; no pre-finetuning baseline evaluated.",
+    "Generated samples include the supplied generator post-filter.",
+    "Heldout membership follows supplied training code; complete checkpoint training history is unavailable.",
+    "Perplexity is computed on prefixes of reviews truncated to 64 tokens, excluding pad and initial condition token.",
+    "Exact text match checks do not detect near-copying."
+  ]
+}

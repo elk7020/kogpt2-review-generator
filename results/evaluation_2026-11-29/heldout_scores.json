@@ -1,0 +1,2802 @@
+[
+  {
+    "id": "9417531",
+    "label": 0,
+    "tokens": 35,
+    "correct_nll_sum": 167.74554443359375,
+    "flipped_nll_sum": 172.11485290527344
+  },
+  {
+    "id": "3644031",
+    "label": 0,
+    "tokens": 5,
+    "correct_nll_sum": 18.214134216308594,
+    "flipped_nll_sum": 18.398042678833008
+  },
+  {
+    "id": "8795987",
+    "label": 1,
+    "tokens": 17,
+    "correct_nll_sum": 95.73213195800781,
+    "flipped_nll_sum": 97.13897705078125
+  },
+  {
+    "id": "6293940",
+    "label": 1,
+    "tokens": 8,
+    "correct_nll_sum": 32.324371337890625,
+    "flipped_nll_sum": 31.06271743774414
+  },
+  {
+    "id": "8018387",
+    "label": 1,
+    "tokens": 32,
+    "correct_nll_sum": 130.54859924316406,
+    "flipped_nll_sum": 140.387451171875
+  },
+  {
+    "id": "9447180",
+    "label": 0,
+    "tokens": 48,
+    "correct_nll_sum": 277.97418212890625,
+    "flipped_nll_sum": 284.38287353515625
+  },
+  {
+    "id": "8054213",
+    "label": 1,
+    "tokens": 11,
+    "correct_nll_sum": 44.49732971191406,
+    "flipped_nll_sum": 45.40721130371094
+  },
+  {
+    "id": "697946",
+    "label": 0,
+    "tokens": 17,
+    "correct_nll_sum": 68.68352508544922,
+    "flipped_nll_sum": 61.1949462890625
+  },
+  {
+    "id": "8200244",
+    "label": 0,
+    "tokens": 17,
+    "correct_nll_sum": 78.36187744140625,
+    "flipped_nll_sum": 83.0925064086914
+  },
+  {
+    "id": "6153476",
+    "label": 0,
+    "tokens": 26,
+    "correct_nll_sum": 165.70721435546875,
+    "flipped_nll_sum": 168.67446899414062
+  },
+  {
+    "id": "9272286",
+    "label": 0,
+    "tokens": 19,
+    "correct_nll_sum": 74.00508117675781,
+    "flipped_nll_sum": 74.82402801513672
+  },
+  {
+    "id": "9412809",
+    "label": 1,
+    "tokens": 19,
+    "correct_nll_sum": 100.74261474609375,
+    "flipped_nll_sum": 108.86238098144531
+  },
+  {
+    "id": "8741657",
+    "label": 0,
+    "tokens": 10,
+    "correct_nll_sum": 35.68370819091797,
+    "flipped_nll_sum": 39.47523880004883
+  },
+  {
+    "id": "7574457",
+    "label": 1,
+    "tokens": 22,
+    "correct_nll_sum": 62.585811614990234,
+    "flipped_nll_sum": 66.7971420288086
+  },
+  {
+    "id": "9838597",
+    "label": 1,
+    "tokens": 8,
+    "correct_nll_sum": 24.663349151611328,
+    "flipped_nll_sum": 28.768388748168945
+  },
+  {
+    "id": "6252521",
+    "label": 1,
+    "tokens": 17,
+    "correct_nll_sum": 50.27155685424805,
+    "flipped_nll_sum": 56.20265197753906
+  },
+  {
+    "id": "10049619",
+    "label": 0,
+    "tokens": 42,
+    "correct_nll_sum": 231.72000122070312,
+    "flipped_nll_sum": 231.05551147460938
+  },
+  {
+    "id": "6225590",
+    "label": 1,
+    "tokens": 8,
+    "correct_nll_sum": 54.108402252197266,
+    "flipped_nll_sum": 54.71856689453125
+  },
+  {
+    "id": "8143705",
+    "label": 0,
+    "tokens": 63,
+    "correct_nll_sum": 285.6133728027344,
+    "flipped_nll_sum": 284.8230895996094
+  },
+  {
+    "id": "4437637",
+    "label": 1,
+    "tokens": 8,
+    "correct_nll_sum": 27.695579528808594,
+    "flipped_nll_sum": 28.22142219543457
+  },
+  {
+    "id": "9851324",
+    "label": 1,
+    "tokens": 8,
+    "correct_nll_sum": 20.78989601135254,
+    "flipped_nll_sum": 21.903749465942383
+  },
+  {
+    "id": "2828219",
+    "label": 0,
+    "tokens": 11,
+    "correct_nll_sum": 48.70547866821289,
+    "flipped_nll_sum": 49.250221252441406
+  },
+  {
+    "id": "2805791",
+    "label": 1,
+    "tokens": 13,
+    "correct_nll_sum": 34.992210388183594,
+    "flipped_nll_sum": 37.989933013916016
+  },
+  {
+    "id": "4205247",
+    "label": 1,
+    "tokens": 15,
+    "correct_nll_sum": 57.380271911621094,
+    "flipped_nll_sum": 60.88761520385742
+  },
+  {
+    "id": "3599547",
+    "label": 0,
+    "tokens": 6,
+    "correct_nll_sum": 19.05913543701172,
+    "flipped_nll_sum": 20.789472579956055
+  },
+  {
+    "id": "843330",
+    "label": 0,
+    "tokens": 15,
+    "correct_nll_sum": 77.85368347167969,
+    "flipped_nll_sum": 78.17766571044922
+  },
+  {
+    "id": "7048477",
+    "label": 0,
+    "tokens": 63,
+    "correct_nll_sum": 318.4890441894531,
+    "flipped_nll_sum": 318.83154296875
+  },
+  {
+    "id": "5420016",
+    "label": 1,
+    "tokens": 21,
+    "correct_nll_sum": 96.40789031982422,
+    "flipped_nll_sum": 98.70831298828125
+  },
+  {
+    "id": "7844762",
+    "label": 0,
+    "tokens": 30,
+    "correct_nll_sum": 137.7510223388672,
+    "flipped_nll_sum": 140.6568603515625
+  },
+  {
+    "id": "3524960",
+    "label": 1,
+    "tokens": 24,
+    "correct_nll_sum": 82.29879760742188,
+    "flipped_nll_sum": 87.72569274902344
+  },
+  {
+    "id": "10135424",
+    "label": 1,
+    "tokens": 35,
+    "correct_nll_sum": 149.6935577392578,
+    "flipped_nll_sum": 150.9874267578125
+  },
+  {
+    "id": "9801484",
+    "label": 1,
+    "tokens": 11,
+    "correct_nll_sum": 25.332923889160156,
+    "flipped_nll_sum": 30.283185958862305
+  },
+  {
+    "id": "9959117",
+    "label": 0,
+    "tokens": 11,
+    "correct_nll_sum": 27.486722946166992,
+    "flipped_nll_sum": 29.303895950317383
+  },
+  {
+    "id": "9588932",
+    "label": 1,
+    "tokens": 28,
+    "correct_nll_sum": 103.127197265625,
+    "flipped_nll_sum": 109.32061767578125
+  },
+  {
+    "id": "500748",
+    "label": 0,
+    "tokens": 18,
+    "correct_nll_sum": 85.41986083984375,
+    "flipped_nll_sum": 88.0001449584961
+  },
+  {
+    "id": "7839062",
+    "label": 1,
+    "tokens": 15,
+    "correct_nll_sum": 55.131492614746094,
+    "flipped_nll_sum": 61.15506362915039
+  },
+  {
+    "id": "7103740",
+    "label": 1,
+    "tokens": 63,
+    "correct_nll_sum": 175.60012817382812,
+    "flipped_nll_sum": 183.50340270996094
+  },
+  {
+    "id": "6359197",
+    "label": 0,
+    "tokens": 6,
+    "correct_nll_sum": 17.477142333984375,
+    "flipped_nll_sum": 21.755481719970703
+  },
+  {
+    "id": "9219698",
+    "label": 0,
+    "tokens": 18,
+    "correct_nll_sum": 74.58447265625,
+    "flipped_nll_sum": 82.34442901611328
+  },
+  {
+    "id": "1286237",
+    "label": 0,
+    "tokens": 12,
+    "correct_nll_sum": 60.374488830566406,
+    "flipped_nll_sum": 61.23780822753906
+  },
+  {
+    "id": "8828467",
+    "label": 1,
+    "tokens": 10,
+    "correct_nll_sum": 45.421058654785156,
+    "flipped_nll_sum": 48.97362518310547
+  },
+  {
+    "id": "6887292",
+    "label": 0,
+    "tokens": 35,
+    "correct_nll_sum": 152.7899932861328,
+    "flipped_nll_sum": 156.35337829589844
+  },
+  {
+    "id": "3593884",
+    "label": 0,
+    "tokens": 18,
+    "correct_nll_sum": 32.3740348815918,
+    "flipped_nll_sum": 33.11699295043945
+  },
+  {
+    "id": "843786",
+    "label": 0,
+    "tokens": 14,
+    "correct_nll_sum": 36.63261032104492,
+    "flipped_nll_sum": 39.16535949707031
+  },
+  {
+    "id": "10037275",
+    "label": 0,
+    "tokens": 16,
+    "correct_nll_sum": 65.87034606933594,
+    "flipped_nll_sum": 76.30278778076172
+  },
+  {
+    "id": "4942800",
+    "label": 0,
+    "tokens": 13,
+    "correct_nll_sum": 68.34629821777344,
+    "flipped_nll_sum": 68.69441223144531
+  },
+  {
+    "id": "8162338",
+    "label": 0,
+    "tokens": 15,
+    "correct_nll_sum": 44.756752014160156,
+    "flipped_nll_sum": 47.56681823730469
+  },
+  {
+    "id": "8131583",
+    "label": 1,
+    "tokens": 11,
+    "correct_nll_sum": 52.223026275634766,
+    "flipped_nll_sum": 54.66004943847656
+  },
+  {
+    "id": "5310735",
+    "label": 1,
+    "tokens": 20,
+    "correct_nll_sum": 76.81246948242188,
+    "flipped_nll_sum": 81.7580337524414
+  },
+  {
+    "id": "1394000",
+    "label": 0,
+    "tokens": 14,
+    "correct_nll_sum": 29.23809814453125,
+    "flipped_nll_sum": 30.602436065673828
+  },
+  {
+    "id": "4800927",
+    "label": 1,
+    "tokens": 11,
+    "correct_nll_sum": 46.1069221496582,
+    "flipped_nll_sum": 48.75882339477539
+  },
+  {
+    "id": "9229310",
+    "label": 1,
+    "tokens": 16,
+    "correct_nll_sum": 65.34236145019531,
+    "flipped_nll_sum": 64.42308044433594
+  },
+  {
+    "id": "8024093",
+    "label": 0,
+    "tokens": 14,
+    "correct_nll_sum": 26.659027099609375,
+    "flipped_nll_sum": 27.918657302856445
+  },
+  {
+    "id": "9879990",
+    "label": 1,
+    "tokens": 26,
+    "correct_nll_sum": 103.28581237792969,
+    "flipped_nll_sum": 108.03182983398438
+  },
+  {
+    "id": "3167390",
+    "label": 0,
+    "tokens": 10,
+    "correct_nll_sum": 33.47050476074219,
+    "flipped_nll_sum": 39.54680252075195
+  },
+  {
+    "id": "6013086",
+    "label": 0,
+    "tokens": 22,
+    "correct_nll_sum": 121.34685516357422,
+    "flipped_nll_sum": 123.05103302001953
+  },
+  {
+    "id": "6887103",
+    "label": 1,
+    "tokens": 19,
+    "correct_nll_sum": 111.95118713378906,
+    "flipped_nll_sum": 116.92749786376953
+  },
+  {
+    "id": "4539649",
+    "label": 1,
+    "tokens": 22,
+    "correct_nll_sum": 111.55665588378906,
+    "flipped_nll_sum": 115.60618591308594
+  },
+  {
+    "id": "690537",
+    "label": 0,
+    "tokens": 7,
+    "correct_nll_sum": 21.01729965209961,
+    "flipped_nll_sum": 23.831275939941406
+  },
+  {
+    "id": "10149354",
+    "label": 0,
+    "tokens": 10,
+    "correct_nll_sum": 29.83485221862793,
+    "flipped_nll_sum": 33.215087890625
+  },
+  {
+    "id": "8708820",
+    "label": 0,
+    "tokens": 24,
+    "correct_nll_sum": 126.46142578125,
+    "flipped_nll_sum": 125.63993835449219
+  },
+  {
+    "id": "6326265",
+    "label": 1,
+    "tokens": 3,
+    "correct_nll_sum": 22.670623779296875,
+    "flipped_nll_sum": 23.458194732666016
+  },
+  {
+    "id": "10074824",
+    "label": 1,
+    "tokens": 27,
+    "correct_nll_sum": 74.40360260009766,
+    "flipped_nll_sum": 76.2079086303711
+  },
+  {
+    "id": "8757576",
+    "label": 1,
+    "tokens": 8,
+    "correct_nll_sum": 49.83723831176758,
+    "flipped_nll_sum": 51.77267074584961
+  },
+  {
+    "id": "8605183",
+    "label": 0,
+    "tokens": 16,
+    "correct_nll_sum": 86.31065368652344,
+    "flipped_nll_sum": 91.86116790771484
+  },
+  {
+    "id": "5477832",
+    "label": 0,
+    "tokens": 16,
+    "correct_nll_sum": 42.45753479003906,
+    "flipped_nll_sum": 46.23530578613281
+  },
+  {
+    "id": "1046521",
+    "label": 0,
+    "tokens": 24,
+    "correct_nll_sum": 67.4196548461914,
+    "flipped_nll_sum": 68.13285064697266
+  },
+  {
+    "id": "9333376",
+    "label": 1,
+    "tokens": 17,
+    "correct_nll_sum": 65.92431640625,
+    "flipped_nll_sum": 65.57440185546875
+  },
+  {
+    "id": "6265300",
+    "label": 0,
+    "tokens": 24,
+    "correct_nll_sum": 83.85575866699219,
+    "flipped_nll_sum": 90.09144592285156
+  },
+  {
+    "id": "8324133",
+    "label": 1,
+    "tokens": 46,
+    "correct_nll_sum": 172.22662353515625,
+    "flipped_nll_sum": 177.37628173828125
+  },
+  {
+    "id": "9306486",
+    "label": 0,
+    "tokens": 14,
+    "correct_nll_sum": 57.75965118408203,
+    "flipped_nll_sum": 58.96003723144531
+  },
+  {
+    "id": "7925768",
+    "label": 1,
+    "tokens": 40,
+    "correct_nll_sum": 144.55186462402344,
+    "flipped_nll_sum": 147.6731414794922
+  },
+  {
+    "id": "4812055",
+    "label": 0,
+    "tokens": 20,
+    "correct_nll_sum": 97.2878189086914,
+    "flipped_nll_sum": 97.20369720458984
+  },
+  {
+    "id": "4849235",
+    "label": 0,
+    "tokens": 20,
+    "correct_nll_sum": 75.1786880493164,
+    "flipped_nll_sum": 80.57577514648438
+  },
+  {
+    "id": "2029411",
+    "label": 0,
+    "tokens": 20,
+    "correct_nll_sum": 64.01402282714844,
+    "flipped_nll_sum": 65.23589324951172
+  },
+  {
+    "id": "1138738",
+    "label": 1,
+    "tokens": 17,
+    "correct_nll_sum": 51.52698516845703,
+    "flipped_nll_sum": 49.4127197265625
+  },
+  {
+    "id": "6318849",
+    "label": 0,
+    "tokens": 20,
+    "correct_nll_sum": 64.5628433227539,
+    "flipped_nll_sum": 67.36776733398438
+  },
+  {
+    "id": "7958851",
+    "label": 0,
+    "tokens": 5,
+    "correct_nll_sum": 21.868167877197266,
+    "flipped_nll_sum": 22.966665267944336
+  },
+  {
+    "id": "8114169",
+    "label": 0,
+    "tokens": 10,
+    "correct_nll_sum": 33.1141471862793,
+    "flipped_nll_sum": 36.78950881958008
+  },
+  {
+    "id": "7528284",
+    "label": 0,
+    "tokens": 10,
+    "correct_nll_sum": 50.80668258666992,
+    "flipped_nll_sum": 54.46572494506836
+  },
+  {
+    "id": "8854155",
+    "label": 0,
+    "tokens": 11,
+    "correct_nll_sum": 48.883697509765625,
+    "flipped_nll_sum": 51.745662689208984
+  },
+  {
+    "id": "6041447",
+    "label": 1,
+    "tokens": 21,
+    "correct_nll_sum": 80.19842529296875,
+    "flipped_nll_sum": 82.4075927734375
+  },
+  {
+    "id": "9123982",
+    "label": 1,
+    "tokens": 10,
+    "correct_nll_sum": 35.103858947753906,
+    "flipped_nll_sum": 38.944610595703125
+  },
+  {
+    "id": "4574646",
+    "label": 0,
+    "tokens": 23,
+    "correct_nll_sum": 112.5915756225586,
+    "flipped_nll_sum": 111.41806030273438
+  },
+  {
+    "id": "7052436",
+    "label": 1,
+    "tokens": 12,
+    "correct_nll_sum": 50.76272201538086,
+    "flipped_nll_sum": 51.52748489379883
+  },
+  {
+    "id": "10194138",
+    "label": 0,
+    "tokens": 36,
+    "correct_nll_sum": 146.42848205566406,
+    "flipped_nll_sum": 147.27073669433594
+  },
+  {
+    "id": "9208387",
+    "label": 1,
+    "tokens": 15,
+    "correct_nll_sum": 63.12667465209961,
+    "flipped_nll_sum": 69.70272064208984
+  },
+  {
+    "id": "9716202",
+    "label": 0,
+    "tokens": 31,
+    "correct_nll_sum": 105.26878356933594,
+    "flipped_nll_sum": 110.37061309814453
+  },
+  {
+    "id": "3576747",
+    "label": 1,
+    "tokens": 13,
+    "correct_nll_sum": 75.57888793945312,
+    "flipped_nll_sum": 80.43905639648438
+  },
+  {
+    "id": "9122721",
+    "label": 1,
+    "tokens": 38,
+    "correct_nll_sum": 172.92962646484375,
+    "flipped_nll_sum": 169.0248260498047
+  },
+  {
+    "id": "7464594",
+    "label": 0,
+    "tokens": 20,
+    "correct_nll_sum": 83.37589263916016,
+    "flipped_nll_sum": 87.09799194335938
+  },
+  {
+    "id": "6173091",
+    "label": 0,
+    "tokens": 23,
+    "correct_nll_sum": 72.94245910644531,
+    "flipped_nll_sum": 79.92146301269531
+  },
+  {
+    "id": "8865194",
+    "label": 0,
+    "tokens": 13,
+    "correct_nll_sum": 35.51313400268555,
+    "flipped_nll_sum": 37.08304214477539
+  },
+  {
+    "id": "9701376",
+    "label": 1,
+    "tokens": 11,
+    "correct_nll_sum": 35.093074798583984,
+    "flipped_nll_sum": 35.24263381958008
+  },
+  {
+    "id": "3646788",
+    "label": 0,
+    "tokens": 6,
+    "correct_nll_sum": 33.03010940551758,
+    "flipped_nll_sum": 36.904441833496094
+  },
+  {
+    "id": "5561587",
+    "label": 0,
+    "tokens": 22,
+    "correct_nll_sum": 71.85413360595703,
+    "flipped_nll_sum": 77.91805267333984
+  },
+  {
+    "id": "349600",
+    "label": 1,
+    "tokens": 22,
+    "correct_nll_sum": 99.73131561279297,
+    "flipped_nll_sum": 100.92450714111328
+  },
+  {
+    "id": "4894837",
+    "label": 0,
+    "tokens": 7,
+    "correct_nll_sum": 46.39496994018555,
+    "flipped_nll_sum": 47.17099380493164
+  },
+  {
+    "id": "3445820",
+    "label": 0,
+    "tokens": 14,
+    "correct_nll_sum": 59.50572204589844,
+    "flipped_nll_sum": 62.06773376464844
+  },
+  {
+    "id": "10093098",
+    "label": 0,
+    "tokens": 8,
+    "correct_nll_sum": 27.374652862548828,
+    "flipped_nll_sum": 31.246315002441406
+  },
+  {
+    "id": "9261628",
+    "label": 1,
+    "tokens": 63,
+    "correct_nll_sum": 263.9546813964844,
+    "flipped_nll_sum": 271.11749267578125
+  },
+  {
+    "id": "8500685",
+    "label": 1,
+    "tokens": 6,
+    "correct_nll_sum": 20.15026092529297,
+    "flipped_nll_sum": 22.304645538330078
+  },
+  {
+    "id": "3930813",
+    "label": 1,
+    "tokens": 12,
+    "correct_nll_sum": 34.75468826293945,
+    "flipped_nll_sum": 38.03374481201172
+  },
+  {
+    "id": "9898333",
+    "label": 1,
+    "tokens": 18,
+    "correct_nll_sum": 60.74590301513672,
+    "flipped_nll_sum": 67.45431518554688
+  },
+  {
+    "id": "3943116",
+    "label": 1,
+    "tokens": 6,
+    "correct_nll_sum": 35.038177490234375,
+    "flipped_nll_sum": 35.12827682495117
+  },
+  {
+    "id": "1051555",
+    "label": 0,
+    "tokens": 12,
+    "correct_nll_sum": 36.1151123046875,
+    "flipped_nll_sum": 43.53427505493164
+  },
+  {
+    "id": "9390509",
+    "label": 0,
+    "tokens": 17,
+    "correct_nll_sum": 90.97647094726562,
+    "flipped_nll_sum": 92.77922821044922
+  },
+  {
+    "id": "9153252",
+    "label": 0,
+    "tokens": 7,
+    "correct_nll_sum": 36.92924880981445,
+    "flipped_nll_sum": 38.62177658081055
+  },
+  {
+    "id": "10163151",
+    "label": 1,
+    "tokens": 63,
+    "correct_nll_sum": 339.0213928222656,
+    "flipped_nll_sum": 350.5892028808594
+  },
+  {
+    "id": "5740357",
+    "label": 0,
+    "tokens": 29,
+    "correct_nll_sum": 85.73220825195312,
+    "flipped_nll_sum": 90.76779174804688
+  },
+  {
+    "id": "5177160",
+    "label": 1,
+    "tokens": 8,
+    "correct_nll_sum": 40.281429290771484,
+    "flipped_nll_sum": 39.02728271484375
+  },
+  {
+    "id": "8725200",
+    "label": 1,
+    "tokens": 9,
+    "correct_nll_sum": 16.844860076904297,
+    "flipped_nll_sum": 20.833637237548828
+  },
+  {
+    "id": "8596295",
+    "label": 0,
+    "tokens": 35,
+    "correct_nll_sum": 180.6508331298828,
+    "flipped_nll_sum": 188.07810974121094
+  },
+  {
+    "id": "8359268",
+    "label": 0,
+    "tokens": 12,
+    "correct_nll_sum": 50.323341369628906,
+    "flipped_nll_sum": 51.68384552001953
+  },
+  {
+    "id": "88141",
+    "label": 1,
+    "tokens": 15,
+    "correct_nll_sum": 82.72698211669922,
+    "flipped_nll_sum": 84.4109115600586
+  },
+  {
+    "id": "8818026",
+    "label": 1,
+    "tokens": 20,
+    "correct_nll_sum": 75.81018829345703,
+    "flipped_nll_sum": 79.08429718017578
+  },
+  {
+    "id": "10276355",
+    "label": 1,
+    "tokens": 13,
+    "correct_nll_sum": 54.346412658691406,
+    "flipped_nll_sum": 57.81217575073242
+  },
+  {
+    "id": "7944258",
+    "label": 1,
+    "tokens": 16,
+    "correct_nll_sum": 46.67384338378906,
+    "flipped_nll_sum": 53.18589782714844
+  },
+  {
+    "id": "6327591",
+    "label": 0,
+    "tokens": 4,
+    "correct_nll_sum": 16.720993041992188,
+    "flipped_nll_sum": 14.920350074768066
+  },
+  {
+    "id": "2259091",
+    "label": 0,
+    "tokens": 13,
+    "correct_nll_sum": 50.11697006225586,
+    "flipped_nll_sum": 53.594970703125
+  },
+  {
+    "id": "9668976",
+    "label": 0,
+    "tokens": 50,
+    "correct_nll_sum": 181.83619689941406,
+    "flipped_nll_sum": 185.41458129882812
+  },
+  {
+    "id": "2185325",
+    "label": 1,
+    "tokens": 12,
+    "correct_nll_sum": 39.00831604003906,
+    "flipped_nll_sum": 42.936275482177734
+  },
+  {
+    "id": "9312319",
+    "label": 0,
+    "tokens": 40,
+    "correct_nll_sum": 169.90455627441406,
+    "flipped_nll_sum": 173.0723419189453
+  },
+  {
+    "id": "7449671",
+    "label": 0,
+    "tokens": 9,
+    "correct_nll_sum": 31.769126892089844,
+    "flipped_nll_sum": 30.729585647583008
+  },
+  {
+    "id": "8887014",
+    "label": 1,
+    "tokens": 17,
+    "correct_nll_sum": 55.19912338256836,
+    "flipped_nll_sum": 54.478904724121094
+  },
+  {
+    "id": "4490754",
+    "label": 1,
+    "tokens": 22,
+    "correct_nll_sum": 86.77348327636719,
+    "flipped_nll_sum": 87.50975799560547
+  },
+  {
+    "id": "9354890",
+    "label": 0,
+    "tokens": 13,
+    "correct_nll_sum": 39.39596176147461,
+    "flipped_nll_sum": 43.626834869384766
+  },
+  {
+    "id": "8422724",
+    "label": 0,
+    "tokens": 19,
+    "correct_nll_sum": 90.89725494384766,
+    "flipped_nll_sum": 90.24705505371094
+  },
+  {
+    "id": "7728705",
+    "label": 0,
+    "tokens": 11,
+    "correct_nll_sum": 52.53993225097656,
+    "flipped_nll_sum": 54.966495513916016
+  },
+  {
+    "id": "8726296",
+    "label": 1,
+    "tokens": 7,
+    "correct_nll_sum": 23.372936248779297,
+    "flipped_nll_sum": 24.43120002746582
+  },
+  {
+    "id": "7442896",
+    "label": 1,
+    "tokens": 51,
+    "correct_nll_sum": 268.5556640625,
+    "flipped_nll_sum": 270.995361328125
+  },
+  {
+    "id": "7157829",
+    "label": 1,
+    "tokens": 62,
+    "correct_nll_sum": 322.49969482421875,
+    "flipped_nll_sum": 324.62347412109375
+  },
+  {
+    "id": "2264329",
+    "label": 1,
+    "tokens": 11,
+    "correct_nll_sum": 40.850685119628906,
+    "flipped_nll_sum": 43.829017639160156
+  },
+  {
+    "id": "6930269",
+    "label": 0,
+    "tokens": 9,
+    "correct_nll_sum": 33.001224517822266,
+    "flipped_nll_sum": 33.417118072509766
+  },
+  {
+    "id": "10070688",
+    "label": 1,
+    "tokens": 21,
+    "correct_nll_sum": 64.01768493652344,
+    "flipped_nll_sum": 71.11534118652344
+  },
+  {
+    "id": "9697577",
+    "label": 1,
+    "tokens": 17,
+    "correct_nll_sum": 90.09146881103516,
+    "flipped_nll_sum": 94.88191986083984
+  },
+  {
+    "id": "8307217",
+    "label": 1,
+    "tokens": 16,
+    "correct_nll_sum": 38.83967971801758,
+    "flipped_nll_sum": 44.40253829956055
+  },
+  {
+    "id": "5243474",
+    "label": 0,
+    "tokens": 17,
+    "correct_nll_sum": 97.53781127929688,
+    "flipped_nll_sum": 102.09422302246094
+  },
+  {
+    "id": "8928832",
+    "label": 1,
+    "tokens": 12,
+    "correct_nll_sum": 34.71063232421875,
+    "flipped_nll_sum": 41.338233947753906
+  },
+  {
+    "id": "5002598",
+    "label": 1,
+    "tokens": 23,
+    "correct_nll_sum": 99.87076568603516,
+    "flipped_nll_sum": 97.88844299316406
+  },
+  {
+    "id": "1897720",
+    "label": 1,
+    "tokens": 23,
+    "correct_nll_sum": 86.09707641601562,
+    "flipped_nll_sum": 85.91967010498047
+  },
+  {
+    "id": "6835649",
+    "label": 0,
+    "tokens": 39,
+    "correct_nll_sum": 163.697509765625,
+    "flipped_nll_sum": 164.92799377441406
+  },
+  {
+    "id": "2166351",
+    "label": 0,
+    "tokens": 15,
+    "correct_nll_sum": 87.07823944091797,
+    "flipped_nll_sum": 88.28019714355469
+  },
+  {
+    "id": "9327846",
+    "label": 1,
+    "tokens": 6,
+    "correct_nll_sum": 21.510887145996094,
+    "flipped_nll_sum": 24.012584686279297
+  },
+  {
+    "id": "33638",
+    "label": 1,
+    "tokens": 12,
+    "correct_nll_sum": 69.42845153808594,
+    "flipped_nll_sum": 72.53607177734375
+  },
+  {
+    "id": "8220121",
+    "label": 0,
+    "tokens": 13,
+    "correct_nll_sum": 51.34599304199219,
+    "flipped_nll_sum": 54.629066467285156
+  },
+  {
+    "id": "8566727",
+    "label": 0,
+    "tokens": 14,
+    "correct_nll_sum": 65.17292022705078,
+    "flipped_nll_sum": 66.32150268554688
+  },
+  {
+    "id": "5707288",
+    "label": 1,
+    "tokens": 20,
+    "correct_nll_sum": 70.04291534423828,
+    "flipped_nll_sum": 73.07946014404297
+  },
+  {
+    "id": "10155644",
+    "label": 1,
+    "tokens": 11,
+    "correct_nll_sum": 54.278106689453125,
+    "flipped_nll_sum": 54.428035736083984
+  },
+  {
+    "id": "2321179",
+    "label": 0,
+    "tokens": 28,
+    "correct_nll_sum": 161.21902465820312,
+    "flipped_nll_sum": 166.32008361816406
+  },
+  {
+    "id": "3577492",
+    "label": 0,
+    "tokens": 21,
+    "correct_nll_sum": 93.16117095947266,
+    "flipped_nll_sum": 95.93153381347656
+  },
+  {
+    "id": "6272430",
+    "label": 1,
+    "tokens": 10,
+    "correct_nll_sum": 41.37440872192383,
+    "flipped_nll_sum": 45.682159423828125
+  },
+  {
+    "id": "9975089",
+    "label": 0,
+    "tokens": 16,
+    "correct_nll_sum": 100.45112609863281,
+    "flipped_nll_sum": 99.61507415771484
+  },
+  {
+    "id": "1002233",
+    "label": 0,
+    "tokens": 15,
+    "correct_nll_sum": 23.25920867919922,
+    "flipped_nll_sum": 24.146997451782227
+  },
+  {
+    "id": "5910892",
+    "label": 0,
+    "tokens": 26,
+    "correct_nll_sum": 101.00396728515625,
+    "flipped_nll_sum": 106.16749572753906
+  },
+  {
+    "id": "8961845",
+    "label": 0,
+    "tokens": 16,
+    "correct_nll_sum": 40.43434143066406,
+    "flipped_nll_sum": 44.28166198730469
+  },
+  {
+    "id": "9719488",
+    "label": 0,
+    "tokens": 16,
+    "correct_nll_sum": 35.41571044921875,
+    "flipped_nll_sum": 39.337589263916016
+  },
+  {
+    "id": "1177133",
+    "label": 1,
+    "tokens": 16,
+    "correct_nll_sum": 62.00334167480469,
+    "flipped_nll_sum": 61.12681579589844
+  },
+  {
+    "id": "4686765",
+    "label": 0,
+    "tokens": 6,
+    "correct_nll_sum": 24.29446792602539,
+    "flipped_nll_sum": 27.578588485717773
+  },
+  {
+    "id": "1776169",
+    "label": 0,
+    "tokens": 13,
+    "correct_nll_sum": 36.9359016418457,
+    "flipped_nll_sum": 41.339263916015625
+  },
+  {
+    "id": "3220426",
+    "label": 0,
+    "tokens": 7,
+    "correct_nll_sum": 25.913354873657227,
+    "flipped_nll_sum": 28.868648529052734
+  },
+  {
+    "id": "4581244",
+    "label": 0,
+    "tokens": 23,
+    "correct_nll_sum": 130.62510681152344,
+    "flipped_nll_sum": 132.053955078125
+  },
+  {
+    "id": "1337249",
+    "label": 1,
+    "tokens": 9,
+    "correct_nll_sum": 54.24989700317383,
+    "flipped_nll_sum": 55.21784210205078
+  },
+  {
+    "id": "7077368",
+    "label": 1,
+    "tokens": 24,
+    "correct_nll_sum": 132.882568359375,
+    "flipped_nll_sum": 136.84194946289062
+  },
+  {
+    "id": "5809193",
+    "label": 0,
+    "tokens": 8,
+    "correct_nll_sum": 24.58308219909668,
+    "flipped_nll_sum": 28.71153450012207
+  },
+  {
+    "id": "3441480",
+    "label": 1,
+    "tokens": 7,
+    "correct_nll_sum": 13.427453994750977,
+    "flipped_nll_sum": 15.791823387145996
+  },
+  {
+    "id": "7560666",
+    "label": 1,
+    "tokens": 26,
+    "correct_nll_sum": 40.07135772705078,
+    "flipped_nll_sum": 43.45212936401367
+  },
+  {
+    "id": "5476648",
+    "label": 0,
+    "tokens": 21,
+    "correct_nll_sum": 124.3910140991211,
+    "flipped_nll_sum": 130.97787475585938
+  },
+  {
+    "id": "3827681",
+    "label": 1,
+    "tokens": 22,
+    "correct_nll_sum": 92.47445678710938,
+    "flipped_nll_sum": 89.92640686035156
+  },
+  {
+    "id": "4708653",
+    "label": 1,
+    "tokens": 25,
+    "correct_nll_sum": 88.90074157714844,
+    "flipped_nll_sum": 93.08565521240234
+  },
+  {
+    "id": "8966571",
+    "label": 1,
+    "tokens": 30,
+    "correct_nll_sum": 111.0934829711914,
+    "flipped_nll_sum": 115.40475463867188
+  },
+  {
+    "id": "5314313",
+    "label": 1,
+    "tokens": 14,
+    "correct_nll_sum": 51.952728271484375,
+    "flipped_nll_sum": 55.39424133300781
+  },
+  {
+    "id": "8058852",
+    "label": 1,
+    "tokens": 23,
+    "correct_nll_sum": 94.32109069824219,
+    "flipped_nll_sum": 95.96273803710938
+  },
+  {
+    "id": "6647111",
+    "label": 1,
+    "tokens": 14,
+    "correct_nll_sum": 55.11398696899414,
+    "flipped_nll_sum": 58.88698196411133
+  },
+  {
+    "id": "9961221",
+    "label": 1,
+    "tokens": 10,
+    "correct_nll_sum": 51.5304069519043,
+    "flipped_nll_sum": 53.98162841796875
+  },
+  {
+    "id": "9589140",
+    "label": 1,
+    "tokens": 24,
+    "correct_nll_sum": 92.55205535888672,
+    "flipped_nll_sum": 96.87126922607422
+  },
+  {
+    "id": "9948252",
+    "label": 0,
+    "tokens": 23,
+    "correct_nll_sum": 62.27176284790039,
+    "flipped_nll_sum": 66.322998046875
+  },
+  {
+    "id": "7881455",
+    "label": 0,
+    "tokens": 33,
+    "correct_nll_sum": 126.27498626708984,
+    "flipped_nll_sum": 132.50933837890625
+  },
+  {
+    "id": "4718657",
+    "label": 1,
+    "tokens": 4,
+    "correct_nll_sum": 17.236465454101562,
+    "flipped_nll_sum": 17.32494354248047
+  },
+  {
+    "id": "1736967",
+    "label": 0,
+    "tokens": 14,
+    "correct_nll_sum": 71.6046371459961,
+    "flipped_nll_sum": 69.39034271240234
+  },
+  {
+    "id": "9956700",
+    "label": 1,
+    "tokens": 16,
+    "correct_nll_sum": 50.80857467651367,
+    "flipped_nll_sum": 52.12662124633789
+  },
+  {
+    "id": "4546670",
+    "label": 0,
+    "tokens": 3,
+    "correct_nll_sum": 25.98381805419922,
+    "flipped_nll_sum": 27.5284423828125
+  },
+  {
+    "id": "9753753",
+    "label": 1,
+    "tokens": 46,
+    "correct_nll_sum": 206.4569091796875,
+    "flipped_nll_sum": 213.33877563476562
+  },
+  {
+    "id": "5022145",
+    "label": 1,
+    "tokens": 21,
+    "correct_nll_sum": 66.49059295654297,
+    "flipped_nll_sum": 70.37511444091797
+  },
+  {
+    "id": "4185986",
+    "label": 1,
+    "tokens": 15,
+    "correct_nll_sum": 35.68854522705078,
+    "flipped_nll_sum": 37.82933044433594
+  },
+  {
+    "id": "9452227",
+    "label": 1,
+    "tokens": 12,
+    "correct_nll_sum": 18.019100189208984,
+    "flipped_nll_sum": 22.239641189575195
+  },
+  {
+    "id": "5652934",
+    "label": 0,
+    "tokens": 19,
+    "correct_nll_sum": 74.53628540039062,
+    "flipped_nll_sum": 79.13119506835938
+  },
+  {
+    "id": "8963086",
+    "label": 1,
+    "tokens": 8,
+    "correct_nll_sum": 23.54400634765625,
+    "flipped_nll_sum": 24.805084228515625
+  },
+  {
+    "id": "7581030",
+    "label": 0,
+    "tokens": 5,
+    "correct_nll_sum": 24.159320831298828,
+    "flipped_nll_sum": 23.562416076660156
+  },
+  {
+    "id": "9810944",
+    "label": 1,
+    "tokens": 18,
+    "correct_nll_sum": 55.94395446777344,
+    "flipped_nll_sum": 64.55900573730469
+  },
+  {
+    "id": "10017550",
+    "label": 1,
+    "tokens": 10,
+    "correct_nll_sum": 24.29522132873535,
+    "flipped_nll_sum": 30.33431053161621
+  },
+  {
+    "id": "4544540",
+    "label": 1,
+    "tokens": 25,
+    "correct_nll_sum": 139.1656951904297,
+    "flipped_nll_sum": 141.1741943359375
+  },
+  {
+    "id": "222318",
+    "label": 1,
+    "tokens": 10,
+    "correct_nll_sum": 21.23021125793457,
+    "flipped_nll_sum": 24.503515243530273
+  },
+  {
+    "id": "8219901",
+    "label": 1,
+    "tokens": 44,
+    "correct_nll_sum": 210.4300537109375,
+    "flipped_nll_sum": 211.50271606445312
+  },
+  {
+    "id": "3738393",
+    "label": 0,
+    "tokens": 13,
+    "correct_nll_sum": 52.45657730102539,
+    "flipped_nll_sum": 55.63460922241211
+  },
+  {
+    "id": "10238887",
+    "label": 0,
+    "tokens": 12,
+    "correct_nll_sum": 35.383792877197266,
+    "flipped_nll_sum": 39.95458984375
+  },
+  {
+    "id": "3426496",
+    "label": 0,
+    "tokens": 13,
+    "correct_nll_sum": 62.679752349853516,
+    "flipped_nll_sum": 63.667266845703125
+  },
+  {
+    "id": "7955354",
+    "label": 0,
+    "tokens": 24,
+    "correct_nll_sum": 82.76178741455078,
+    "flipped_nll_sum": 88.9227066040039
+  },
+  {
+    "id": "9799217",
+    "label": 1,
+    "tokens": 11,
+    "correct_nll_sum": 23.743114471435547,
+    "flipped_nll_sum": 29.17206382751465
+  },
+  {
+    "id": "9809095",
+    "label": 1,
+    "tokens": 10,
+    "correct_nll_sum": 28.28164291381836,
+    "flipped_nll_sum": 31.468952178955078
+  },
+  {
+    "id": "4925397",
+    "label": 0,
+    "tokens": 7,
+    "correct_nll_sum": 15.459604263305664,
+    "flipped_nll_sum": 16.233352661132812
+  },
+  {
+    "id": "9759813",
+    "label": 1,
+    "tokens": 17,
+    "correct_nll_sum": 64.31769561767578,
+    "flipped_nll_sum": 67.77546691894531
+  },
+  {
+    "id": "2432953",
+    "label": 1,
+    "tokens": 27,
+    "correct_nll_sum": 134.57376098632812,
+    "flipped_nll_sum": 135.68907165527344
+  },
+  {
+    "id": "10262882",
+    "label": 0,
+    "tokens": 20,
+    "correct_nll_sum": 68.68863677978516,
+    "flipped_nll_sum": 69.45543670654297
+  },
+  {
+    "id": "387380",
+    "label": 1,
+    "tokens": 6,
+    "correct_nll_sum": 18.9146785736084,
+    "flipped_nll_sum": 19.284534454345703
+  },
+  {
+    "id": "7234273",
+    "label": 0,
+    "tokens": 25,
+    "correct_nll_sum": 96.86175537109375,
+    "flipped_nll_sum": 94.53857421875
+  },
+  {
+    "id": "919726",
+    "label": 1,
+    "tokens": 15,
+    "correct_nll_sum": 51.859554290771484,
+    "flipped_nll_sum": 50.520565032958984
+  },
+  {
+    "id": "83000",
+    "label": 1,
+    "tokens": 15,
+    "correct_nll_sum": 37.78288269042969,
+    "flipped_nll_sum": 39.12492752075195
+  },
+  {
+    "id": "2125563",
+    "label": 1,
+    "tokens": 14,
+    "correct_nll_sum": 73.16009521484375,
+    "flipped_nll_sum": 74.54364013671875
+  },
+  {
+    "id": "7236997",
+    "label": 1,
+    "tokens": 13,
+    "correct_nll_sum": 35.49317932128906,
+    "flipped_nll_sum": 39.7776985168457
+  },
+  {
+    "id": "500839",
+    "label": 0,
+    "tokens": 13,
+    "correct_nll_sum": 57.008541107177734,
+    "flipped_nll_sum": 57.26124572753906
+  },
+  {
+    "id": "2702081",
+    "label": 0,
+    "tokens": 19,
+    "correct_nll_sum": 99.67082214355469,
+    "flipped_nll_sum": 100.95026397705078
+  },
+  {
+    "id": "551032",
+    "label": 1,
+    "tokens": 20,
+    "correct_nll_sum": 103.28951263427734,
+    "flipped_nll_sum": 94.1937484741211
+  },
+  {
+    "id": "6573046",
+    "label": 0,
+    "tokens": 22,
+    "correct_nll_sum": 82.12708282470703,
+    "flipped_nll_sum": 82.51039123535156
+  },
+  {
+    "id": "8694884",
+    "label": 1,
+    "tokens": 27,
+    "correct_nll_sum": 91.07673645019531,
+    "flipped_nll_sum": 95.68677520751953
+  },
+  {
+    "id": "9749667",
+    "label": 1,
+    "tokens": 26,
+    "correct_nll_sum": 102.96858978271484,
+    "flipped_nll_sum": 105.91350555419922
+  },
+  {
+    "id": "5813806",
+    "label": 0,
+    "tokens": 13,
+    "correct_nll_sum": 60.90453338623047,
+    "flipped_nll_sum": 62.19866180419922
+  },
+  {
+    "id": "3538891",
+    "label": 0,
+    "tokens": 15,
+    "correct_nll_sum": 68.68538665771484,
+    "flipped_nll_sum": 67.50459289550781
+  },
+  {
+    "id": "8789843",
+    "label": 1,
+    "tokens": 13,
+    "correct_nll_sum": 33.00411605834961,
+    "flipped_nll_sum": 35.58866882324219
+  },
+  {
+    "id": "5344939",
+    "label": 1,
+    "tokens": 22,
+    "correct_nll_sum": 84.76546478271484,
+    "flipped_nll_sum": 90.82544708251953
+  },
+  {
+    "id": "7472792",
+    "label": 1,
+    "tokens": 33,
+    "correct_nll_sum": 90.36688232421875,
+    "flipped_nll_sum": 99.76322937011719
+  },
+  {
+    "id": "5017089",
+    "label": 0,
+    "tokens": 10,
+    "correct_nll_sum": 46.809349060058594,
+    "flipped_nll_sum": 47.41576385498047
+  },
+  {
+    "id": "4859584",
+    "label": 0,
+    "tokens": 24,
+    "correct_nll_sum": 114.99944305419922,
+    "flipped_nll_sum": 119.1521987915039
+  },
+  {
+    "id": "8337123",
+    "label": 1,
+    "tokens": 10,
+    "correct_nll_sum": 21.045133590698242,
+    "flipped_nll_sum": 21.77834701538086
+  },
+  {
+    "id": "8058484",
+    "label": 1,
+    "tokens": 61,
+    "correct_nll_sum": 283.6694030761719,
+    "flipped_nll_sum": 282.0212097167969
+  },
+  {
+    "id": "4816821",
+    "label": 1,
+    "tokens": 16,
+    "correct_nll_sum": 61.76891326904297,
+    "flipped_nll_sum": 64.46441650390625
+  },
+  {
+    "id": "155584",
+    "label": 0,
+    "tokens": 5,
+    "correct_nll_sum": 14.960517883300781,
+    "flipped_nll_sum": 20.664649963378906
+  },
+  {
+    "id": "12596",
+    "label": 1,
+    "tokens": 20,
+    "correct_nll_sum": 102.78428649902344,
+    "flipped_nll_sum": 106.29711151123047
+  },
+  {
+    "id": "8232471",
+    "label": 1,
+    "tokens": 9,
+    "correct_nll_sum": 24.6884708404541,
+    "flipped_nll_sum": 27.736953735351562
+  },
+  {
+    "id": "8638437",
+    "label": 0,
+    "tokens": 63,
+    "correct_nll_sum": 266.0356750488281,
+    "flipped_nll_sum": 268.07568359375
+  },
+  {
+    "id": "8928281",
+    "label": 1,
+    "tokens": 32,
+    "correct_nll_sum": 111.91276550292969,
+    "flipped_nll_sum": 116.05647277832031
+  },
+  {
+    "id": "3878063",
+    "label": 1,
+    "tokens": 11,
+    "correct_nll_sum": 34.634361267089844,
+    "flipped_nll_sum": 37.595664978027344
+  },
+  {
+    "id": "6961628",
+    "label": 0,
+    "tokens": 14,
+    "correct_nll_sum": 41.58037185668945,
+    "flipped_nll_sum": 46.37458419799805
+  },
+  {
+    "id": "10211489",
+    "label": 0,
+    "tokens": 18,
+    "correct_nll_sum": 55.633399963378906,
+    "flipped_nll_sum": 56.08806228637695
+  },
+  {
+    "id": "9089777",
+    "label": 1,
+    "tokens": 63,
+    "correct_nll_sum": 326.62884521484375,
+    "flipped_nll_sum": 341.1192626953125
+  },
+  {
+    "id": "2706660",
+    "label": 0,
+    "tokens": 10,
+    "correct_nll_sum": 46.15290069580078,
+    "flipped_nll_sum": 50.13563919067383
+  },
+  {
+    "id": "8932862",
+    "label": 1,
+    "tokens": 17,
+    "correct_nll_sum": 72.79474639892578,
+    "flipped_nll_sum": 75.05451965332031
+  },
+  {
+    "id": "5773946",
+    "label": 0,
+    "tokens": 25,
+    "correct_nll_sum": 114.51539611816406,
+    "flipped_nll_sum": 115.42086029052734
+  },
+  {
+    "id": "6409529",
+    "label": 1,
+    "tokens": 28,
+    "correct_nll_sum": 123.29220581054688,
+    "flipped_nll_sum": 126.5133285522461
+  },
+  {
+    "id": "9227308",
+    "label": 1,
+    "tokens": 19,
+    "correct_nll_sum": 39.69683837890625,
+    "flipped_nll_sum": 42.557838439941406
+  },
+  {
+    "id": "7908187",
+    "label": 1,
+    "tokens": 12,
+    "correct_nll_sum": 71.8603286743164,
+    "flipped_nll_sum": 74.85536193847656
+  },
+  {
+    "id": "1456561",
+    "label": 1,
+    "tokens": 12,
+    "correct_nll_sum": 53.44194030761719,
+    "flipped_nll_sum": 61.30608367919922
+  },
+  {
+    "id": "9943551",
+    "label": 1,
+    "tokens": 35,
+    "correct_nll_sum": 170.79776000976562,
+    "flipped_nll_sum": 173.5205535888672
+  },
+  {
+    "id": "9152475",
+    "label": 1,
+    "tokens": 13,
+    "correct_nll_sum": 84.48328399658203,
+    "flipped_nll_sum": 83.10084533691406
+  },
+  {
+    "id": "3141383",
+    "label": 0,
+    "tokens": 25,
+    "correct_nll_sum": 67.17280578613281,
+    "flipped_nll_sum": 75.88906860351562
+  },
+  {
+    "id": "6928887",
+    "label": 1,
+    "tokens": 12,
+    "correct_nll_sum": 52.03249740600586,
+    "flipped_nll_sum": 55.14302062988281
+  },
+  {
+    "id": "9850747",
+    "label": 1,
+    "tokens": 11,
+    "correct_nll_sum": 33.09783172607422,
+    "flipped_nll_sum": 37.340152740478516
+  },
+  {
+    "id": "9420399",
+    "label": 0,
+    "tokens": 26,
+    "correct_nll_sum": 134.46559143066406,
+    "flipped_nll_sum": 137.45599365234375
+  },
+  {
+    "id": "8395648",
+    "label": 0,
+    "tokens": 22,
+    "correct_nll_sum": 80.78652954101562,
+    "flipped_nll_sum": 87.62405395507812
+  },
+  {
+    "id": "8537691",
+    "label": 1,
+    "tokens": 56,
+    "correct_nll_sum": 216.2625732421875,
+    "flipped_nll_sum": 217.854736328125
+  },
+  {
+    "id": "3493075",
+    "label": 0,
+    "tokens": 32,
+    "correct_nll_sum": 153.140625,
+    "flipped_nll_sum": 155.021728515625
+  },
+  {
+    "id": "494515",
+    "label": 1,
+    "tokens": 12,
+    "correct_nll_sum": 56.30659103393555,
+    "flipped_nll_sum": 59.202613830566406
+  },
+  {
+    "id": "10014846",
+    "label": 0,
+    "tokens": 24,
+    "correct_nll_sum": 99.81974029541016,
+    "flipped_nll_sum": 103.49090576171875
+  },
+  {
+    "id": "10060453",
+    "label": 1,
+    "tokens": 38,
+    "correct_nll_sum": 116.62419128417969,
+    "flipped_nll_sum": 125.98446655273438
+  },
+  {
+    "id": "9668306",
+    "label": 0,
+    "tokens": 9,
+    "correct_nll_sum": 27.114646911621094,
+    "flipped_nll_sum": 29.73059844970703
+  },
+  {
+    "id": "8136383",
+    "label": 0,
+    "tokens": 12,
+    "correct_nll_sum": 26.49029541015625,
+    "flipped_nll_sum": 29.85018539428711
+  },
+  {
+    "id": "2196587",
+    "label": 1,
+    "tokens": 25,
+    "correct_nll_sum": 120.09327697753906,
+    "flipped_nll_sum": 127.63321685791016
+  },
+  {
+    "id": "5809832",
+    "label": 1,
+    "tokens": 8,
+    "correct_nll_sum": 27.81334686279297,
+    "flipped_nll_sum": 30.391300201416016
+  },
+  {
+    "id": "713260",
+    "label": 0,
+    "tokens": 15,
+    "correct_nll_sum": 48.549346923828125,
+    "flipped_nll_sum": 44.675880432128906
+  },
+  {
+    "id": "8354605",
+    "label": 1,
+    "tokens": 29,
+    "correct_nll_sum": 118.42057800292969,
+    "flipped_nll_sum": 115.9821548461914
+  },
+  {
+    "id": "10018893",
+    "label": 1,
+    "tokens": 24,
+    "correct_nll_sum": 110.09548950195312,
+    "flipped_nll_sum": 110.9137954711914
+  },
+  {
+    "id": "9868643",
+    "label": 0,
+    "tokens": 10,
+    "correct_nll_sum": 49.941856384277344,
+    "flipped_nll_sum": 50.036617279052734
+  },
+  {
+    "id": "9338258",
+    "label": 0,
+    "tokens": 21,
+    "correct_nll_sum": 70.16883850097656,
+    "flipped_nll_sum": 72.4933090209961
+  },
+  {
+    "id": "7571656",
+    "label": 0,
+    "tokens": 18,
+    "correct_nll_sum": 86.26345825195312,
+    "flipped_nll_sum": 87.32501983642578
+  },
+  {
+    "id": "9328104",
+    "label": 1,
+    "tokens": 9,
+    "correct_nll_sum": 15.89991283416748,
+    "flipped_nll_sum": 21.975156784057617
+  },
+  {
+    "id": "5465056",
+    "label": 0,
+    "tokens": 13,
+    "correct_nll_sum": 54.206024169921875,
+    "flipped_nll_sum": 56.42980194091797
+  },
+  {
+    "id": "5421817",
+    "label": 0,
+    "tokens": 7,
+    "correct_nll_sum": 34.29888153076172,
+    "flipped_nll_sum": 35.70405960083008
+  },
+  {
+    "id": "9123978",
+    "label": 1,
+    "tokens": 12,
+    "correct_nll_sum": 41.59746551513672,
+    "flipped_nll_sum": 49.6237907409668
+  },
+  {
+    "id": "9298492",
+    "label": 1,
+    "tokens": 20,
+    "correct_nll_sum": 52.08572769165039,
+    "flipped_nll_sum": 53.20305252075195
+  },
+  {
+    "id": "6643238",
+    "label": 1,
+    "tokens": 27,
+    "correct_nll_sum": 113.61830139160156,
+    "flipped_nll_sum": 114.55036163330078
+  },
+  {
+    "id": "9937509",
+    "label": 1,
+    "tokens": 12,
+    "correct_nll_sum": 61.27364730834961,
+    "flipped_nll_sum": 63.09125900268555
+  },
+  {
+    "id": "1502063",
+    "label": 0,
+    "tokens": 20,
+    "correct_nll_sum": 72.97074127197266,
+    "flipped_nll_sum": 76.60244750976562
+  },
+  {
+    "id": "8627122",
+    "label": 0,
+    "tokens": 18,
+    "correct_nll_sum": 48.774993896484375,
+    "flipped_nll_sum": 54.98340606689453
+  },
+  {
+    "id": "3515745",
+    "label": 1,
+    "tokens": 7,
+    "correct_nll_sum": 22.952007293701172,
+    "flipped_nll_sum": 22.079410552978516
+  },
+  {
+    "id": "10250912",
+    "label": 0,
+    "tokens": 7,
+    "correct_nll_sum": 20.809534072875977,
+    "flipped_nll_sum": 21.638301849365234
+  },
+  {
+    "id": "10007348",
+    "label": 1,
+    "tokens": 12,
+    "correct_nll_sum": 66.1107177734375,
+    "flipped_nll_sum": 66.52909088134766
+  },
+  {
+    "id": "8320007",
+    "label": 1,
+    "tokens": 21,
+    "correct_nll_sum": 60.55494689941406,
+    "flipped_nll_sum": 66.15118408203125
+  },
+  {
+    "id": "752767",
+    "label": 1,
+    "tokens": 10,
+    "correct_nll_sum": 45.79190444946289,
+    "flipped_nll_sum": 48.5270881652832
+  },
+  {
+    "id": "15453",
+    "label": 1,
+    "tokens": 20,
+    "correct_nll_sum": 62.01441192626953,
+    "flipped_nll_sum": 62.86334228515625
+  },
+  {
+    "id": "5561099",
+    "label": 0,
+    "tokens": 10,
+    "correct_nll_sum": 29.087411880493164,
+    "flipped_nll_sum": 31.685516357421875
+  },
+  {
+    "id": "7575666",
+    "label": 0,
+    "tokens": 63,
+    "correct_nll_sum": 26.07485580444336,
+    "flipped_nll_sum": 27.562397003173828
+  },
+  {
+    "id": "1097301",
+    "label": 1,
+    "tokens": 21,
+    "correct_nll_sum": 54.755836486816406,
+    "flipped_nll_sum": 65.09281921386719
+  },
+  {
+    "id": "8589266",
+    "label": 0,
+    "tokens": 8,
+    "correct_nll_sum": 24.068737030029297,
+    "flipped_nll_sum": 26.484375
+  },
+  {
+    "id": "5317707",
+    "label": 1,
+    "tokens": 20,
+    "correct_nll_sum": 91.78428649902344,
+    "flipped_nll_sum": 96.62667083740234
+  },
+  {
+    "id": "8262948",
+    "label": 0,
+    "tokens": 49,
+    "correct_nll_sum": 181.16671752929688,
+    "flipped_nll_sum": 183.02267456054688
+  },
+  {
+    "id": "9655214",
+    "label": 0,
+    "tokens": 52,
+    "correct_nll_sum": 233.8123779296875,
+    "flipped_nll_sum": 231.97869873046875
+  },
+  {
+    "id": "9382015",
+    "label": 1,
+    "tokens": 13,
+    "correct_nll_sum": 64.78666687011719,
+    "flipped_nll_sum": 63.16240310668945
+  },
+  {
+    "id": "9161672",
+    "label": 0,
+    "tokens": 14,
+    "correct_nll_sum": 32.01539993286133,
+    "flipped_nll_sum": 33.007850646972656
+  },
+  {
+    "id": "8052999",
+    "label": 1,
+    "tokens": 14,
+    "correct_nll_sum": 32.969242095947266,
+    "flipped_nll_sum": 33.690650939941406
+  },
+  {
+    "id": "7060429",
+    "label": 1,
+    "tokens": 44,
+    "correct_nll_sum": 178.7314453125,
+    "flipped_nll_sum": 185.07492065429688
+  },
+  {
+    "id": "6307443",
+    "label": 1,
+    "tokens": 9,
+    "correct_nll_sum": 45.414024353027344,
+    "flipped_nll_sum": 46.465396881103516
+  },
+  {
+    "id": "7534451",
+    "label": 1,
+    "tokens": 11,
+    "correct_nll_sum": 21.174335479736328,
+    "flipped_nll_sum": 23.781850814819336
+  },
+  {
+    "id": "9649587",
+    "label": 0,
+    "tokens": 12,
+    "correct_nll_sum": 56.816558837890625,
+    "flipped_nll_sum": 57.452980041503906
+  },
+  {
+    "id": "9459983",
+    "label": 0,
+    "tokens": 14,
+    "correct_nll_sum": 63.563438415527344,
+    "flipped_nll_sum": 65.03246307373047
+  },
+  {
+    "id": "5689246",
+    "label": 0,
+    "tokens": 16,
+    "correct_nll_sum": 55.424095153808594,
+    "flipped_nll_sum": 61.413490295410156
+  },
+  {
+    "id": "9210391",
+    "label": 1,
+    "tokens": 16,
+    "correct_nll_sum": 29.160781860351562,
+    "flipped_nll_sum": 35.4208984375
+  },
+  {
+    "id": "6845874",
+    "label": 0,
+    "tokens": 13,
+    "correct_nll_sum": 36.68095397949219,
+    "flipped_nll_sum": 41.27336502075195
+  },
+  {
+    "id": "5576704",
+    "label": 0,
+    "tokens": 20,
+    "correct_nll_sum": 60.840980529785156,
+    "flipped_nll_sum": 67.58621215820312
+  },
+  {
+    "id": "8316211",
+    "label": 0,
+    "tokens": 38,
+    "correct_nll_sum": 160.77984619140625,
+    "flipped_nll_sum": 164.64303588867188
+  },
+  {
+    "id": "5778089",
+    "label": 1,
+    "tokens": 24,
+    "correct_nll_sum": 101.77469635009766,
+    "flipped_nll_sum": 111.44337463378906
+  },
+  {
+    "id": "8192649",
+    "label": 1,
+    "tokens": 10,
+    "correct_nll_sum": 27.412952423095703,
+    "flipped_nll_sum": 31.115957260131836
+  },
+  {
+    "id": "10244972",
+    "label": 0,
+    "tokens": 11,
+    "correct_nll_sum": 32.23582077026367,
+    "flipped_nll_sum": 35.3599739074707
+  },
+  {
+    "id": "3905233",
+    "label": 0,
+    "tokens": 6,
+    "correct_nll_sum": 24.298187255859375,
+    "flipped_nll_sum": 22.851375579833984
+  },
+  {
+    "id": "4610560",
+    "label": 0,
+    "tokens": 10,
+    "correct_nll_sum": 31.47284698486328,
+    "flipped_nll_sum": 29.703142166137695
+  },
+  {
+    "id": "126895",
+    "label": 1,
+    "tokens": 5,
+    "correct_nll_sum": 12.399272918701172,
+    "flipped_nll_sum": 14.440008163452148
+  },
+  {
+    "id": "1142687",
+    "label": 0,
+    "tokens": 15,
+    "correct_nll_sum": 66.75856018066406,
+    "flipped_nll_sum": 68.56556701660156
+  },
+  {
+    "id": "8876588",
+    "label": 0,
+    "tokens": 13,
+    "correct_nll_sum": 73.92460632324219,
+    "flipped_nll_sum": 80.47948455810547
+  },
+  {
+    "id": "7414507",
+    "label": 0,
+    "tokens": 13,
+    "correct_nll_sum": 64.99430847167969,
+    "flipped_nll_sum": 67.6654281616211
+  },
+  {
+    "id": "8890046",
+    "label": 1,
+    "tokens": 44,
+    "correct_nll_sum": 112.25962829589844,
+    "flipped_nll_sum": 119.83927917480469
+  },
+  {
+    "id": "768687",
+    "label": 1,
+    "tokens": 9,
+    "correct_nll_sum": 47.097896575927734,
+    "flipped_nll_sum": 49.08734893798828
+  },
+  {
+    "id": "5938013",
+    "label": 1,
+    "tokens": 16,
+    "correct_nll_sum": 74.08045196533203,
+    "flipped_nll_sum": 74.43468475341797
+  },
+  {
+    "id": "7470409",
+    "label": 0,
+    "tokens": 22,
+    "correct_nll_sum": 110.87097930908203,
+    "flipped_nll_sum": 109.08944702148438
+  },
+  {
+    "id": "20903",
+    "label": 0,
+    "tokens": 17,
+    "correct_nll_sum": 70.80887603759766,
+    "flipped_nll_sum": 73.5737533569336
+  },
+  {
+    "id": "10059265",
+    "label": 1,
+    "tokens": 31,
+    "correct_nll_sum": 121.77729034423828,
+    "flipped_nll_sum": 131.59031677246094
+  },
+  {
+    "id": "8766912",
+    "label": 1,
+    "tokens": 25,
+    "correct_nll_sum": 116.45635986328125,
+    "flipped_nll_sum": 113.39413452148438
+  },
+  {
+    "id": "6602628",
+    "label": 0,
+    "tokens": 27,
+    "correct_nll_sum": 85.08063507080078,
+    "flipped_nll_sum": 88.57444763183594
+  },
+  {
+    "id": "8683009",
+    "label": 0,
+    "tokens": 31,
+    "correct_nll_sum": 103.0989990234375,
+    "flipped_nll_sum": 105.37030029296875
+  },
+  {
+    "id": "6683981",
+    "label": 1,
+    "tokens": 27,
+    "correct_nll_sum": 112.6552734375,
+    "flipped_nll_sum": 113.91511535644531
+  },
+  {
+    "id": "10155543",
+    "label": 1,
+    "tokens": 20,
+    "correct_nll_sum": 93.28723907470703,
+    "flipped_nll_sum": 93.84956359863281
+  },
+  {
+    "id": "8017640",
+    "label": 0,
+    "tokens": 36,
+    "correct_nll_sum": 97.9324722290039,
+    "flipped_nll_sum": 105.7430419921875
+  },
+  {
+    "id": "1877806",
+    "label": 0,
+    "tokens": 11,
+    "correct_nll_sum": 50.03086471557617,
+    "flipped_nll_sum": 51.024967193603516
+  },
+  {
+    "id": "8354523",
+    "label": 0,
+    "tokens": 63,
+    "correct_nll_sum": 283.4440002441406,
+    "flipped_nll_sum": 282.9504699707031
+  },
+  {
+    "id": "5501149",
+    "label": 0,
+    "tokens": 14,
+    "correct_nll_sum": 36.39685821533203,
+    "flipped_nll_sum": 38.41875457763672
+  },
+  {
+    "id": "10151221",
+    "label": 0,
+    "tokens": 54,
+    "correct_nll_sum": 202.14439392089844,
+    "flipped_nll_sum": 208.99195861816406
+  },
+  {
+    "id": "8208930",
+    "label": 0,
+    "tokens": 9,
+    "correct_nll_sum": 24.21233558654785,
+    "flipped_nll_sum": 23.156021118164062
+  },
+  {
+    "id": "169267",
+    "label": 0,
+    "tokens": 11,
+    "correct_nll_sum": 50.56801223754883,
+    "flipped_nll_sum": 52.67170715332031
+  },
+  {
+    "id": "9626244",
+    "label": 1,
+    "tokens": 18,
+    "correct_nll_sum": 73.41754150390625,
+    "flipped_nll_sum": 78.1406021118164
+  },
+  {
+    "id": "7863479",
+    "label": 0,
+    "tokens": 12,
+    "correct_nll_sum": 58.72802734375,
+    "flipped_nll_sum": 60.94010543823242
+  },
+  {
+    "id": "7246756",
+    "label": 1,
+    "tokens": 39,
+    "correct_nll_sum": 150.1693878173828,
+    "flipped_nll_sum": 155.8531036376953
+  },
+  {
+    "id": "368109",
+    "label": 1,
+    "tokens": 11,
+    "correct_nll_sum": 37.173683166503906,
+    "flipped_nll_sum": 38.005401611328125
+  },
+  {
+    "id": "7274890",
+    "label": 0,
+    "tokens": 11,
+    "correct_nll_sum": 49.6075439453125,
+    "flipped_nll_sum": 52.715145111083984
+  },
+  {
+    "id": "8639697",
+    "label": 0,
+    "tokens": 14,
+    "correct_nll_sum": 81.41062927246094,
+    "flipped_nll_sum": 78.61829376220703
+  },
+  {
+    "id": "5307466",
+    "label": 1,
+    "tokens": 23,
+    "correct_nll_sum": 122.45093536376953,
+    "flipped_nll_sum": 125.73526000976562
+  },
+  {
+    "id": "9106792",
+    "label": 0,
+    "tokens": 20,
+    "correct_nll_sum": 65.06781768798828,
+    "flipped_nll_sum": 69.59866333007812
+  },
+  {
+    "id": "5051943",
+    "label": 1,
+    "tokens": 23,
+    "correct_nll_sum": 88.10013580322266,
+    "flipped_nll_sum": 84.20077514648438
+  },
+  {
+    "id": "10252745",
+    "label": 1,
+    "tokens": 17,
+    "correct_nll_sum": 58.10436248779297,
+    "flipped_nll_sum": 58.23828887939453
+  },
+  {
+    "id": "3895640",
+    "label": 0,
+    "tokens": 25,
+    "correct_nll_sum": 101.70912170410156,
+    "flipped_nll_sum": 103.588623046875
+  },
+  {
+    "id": "7631206",
+    "label": 1,
+    "tokens": 12,
+    "correct_nll_sum": 21.45030403137207,
+    "flipped_nll_sum": 26.611190795898438
+  },
+  {
+    "id": "9369445",
+    "label": 1,
+    "tokens": 12,
+    "correct_nll_sum": 36.38433074951172,
+    "flipped_nll_sum": 39.02351379394531
+  },
+  {
+    "id": "8760350",
+    "label": 0,
+    "tokens": 14,
+    "correct_nll_sum": 40.10541915893555,
+    "flipped_nll_sum": 43.58138656616211
+  },
+  {
+    "id": "8229779",
+    "label": 0,
+    "tokens": 18,
+    "correct_nll_sum": 68.08126831054688,
+    "flipped_nll_sum": 73.84186553955078
+  },
+  {
+    "id": "6383622",
+    "label": 0,
+    "tokens": 5,
+    "correct_nll_sum": 17.735443115234375,
+    "flipped_nll_sum": 21.194364547729492
+  },
+  {
+    "id": "7693740",
+    "label": 1,
+    "tokens": 24,
+    "correct_nll_sum": 75.84502410888672,
+    "flipped_nll_sum": 79.94699096679688
+  },
+  {
+    "id": "10168369",
+    "label": 0,
+    "tokens": 10,
+    "correct_nll_sum": 33.84143829345703,
+    "flipped_nll_sum": 40.305110931396484
+  },
+  {
+    "id": "8115623",
+    "label": 0,
+    "tokens": 49,
+    "correct_nll_sum": 187.07513427734375,
+    "flipped_nll_sum": 195.4518585205078
+  },
+  {
+    "id": "10088667",
+    "label": 1,
+    "tokens": 12,
+    "correct_nll_sum": 37.115447998046875,
+    "flipped_nll_sum": 41.7935676574707
+  },
+  {
+    "id": "7918617",
+    "label": 0,
+    "tokens": 19,
+    "correct_nll_sum": 61.78300857543945,
+    "flipped_nll_sum": 63.137969970703125
+  },
+  {
+    "id": "5838279",
+    "label": 1,
+    "tokens": 24,
+    "correct_nll_sum": 117.68233489990234,
+    "flipped_nll_sum": 119.76919555664062
+  },
+  {
+    "id": "6640880",
+    "label": 0,
+    "tokens": 9,
+    "correct_nll_sum": 34.958499908447266,
+    "flipped_nll_sum": 37.624717712402344
+  },
+  {
+    "id": "2936498",
+    "label": 0,
+    "tokens": 17,
+    "correct_nll_sum": 99.41173553466797,
+    "flipped_nll_sum": 102.08970642089844
+  },
+  {
+    "id": "8972850",
+    "label": 1,
+    "tokens": 20,
+    "correct_nll_sum": 81.17106628417969,
+    "flipped_nll_sum": 89.42740631103516
+  },
+  {
+    "id": "10128348",
+    "label": 0,
+    "tokens": 15,
+    "correct_nll_sum": 39.63420867919922,
+    "flipped_nll_sum": 41.76417922973633
+  },
+  {
+    "id": "3126635",
+    "label": 0,
+    "tokens": 15,
+    "correct_nll_sum": 34.70076370239258,
+    "flipped_nll_sum": 38.58125305175781
+  },
+  {
+    "id": "6918772",
+    "label": 0,
+    "tokens": 4,
+    "correct_nll_sum": 24.82906150817871,
+    "flipped_nll_sum": 23.83156967163086
+  },
+  {
+    "id": "3584118",
+    "label": 1,
+    "tokens": 9,
+    "correct_nll_sum": 54.021881103515625,
+    "flipped_nll_sum": 54.668190002441406
+  },
+  {
+    "id": "9906511",
+    "label": 1,
+    "tokens": 19,
+    "correct_nll_sum": 56.80046844482422,
+    "flipped_nll_sum": 58.876747131347656
+  },
+  {
+    "id": "9844398",
+    "label": 1,
+    "tokens": 18,
+    "correct_nll_sum": 54.71774673461914,
+    "flipped_nll_sum": 60.007789611816406
+  },
+  {
+    "id": "7008294",
+    "label": 0,
+    "tokens": 53,
+    "correct_nll_sum": 286.6637878417969,
+    "flipped_nll_sum": 285.7843017578125
+  },
+  {
+    "id": "8891733",
+    "label": 1,
+    "tokens": 12,
+    "correct_nll_sum": 64.86090850830078,
+    "flipped_nll_sum": 68.33367919921875
+  },
+  {
+    "id": "5555685",
+    "label": 1,
+    "tokens": 10,
+    "correct_nll_sum": 57.56195831298828,
+    "flipped_nll_sum": 54.32450485229492
+  },
+  {
+    "id": "9503116",
+    "label": 0,
+    "tokens": 54,
+    "correct_nll_sum": 251.06549072265625,
+    "flipped_nll_sum": 255.37167358398438
+  },
+  {
+    "id": "9419157",
+    "label": 0,
+    "tokens": 24,
+    "correct_nll_sum": 103.05404663085938,
+    "flipped_nll_sum": 106.0311508178711
+  },
+  {
+    "id": "6896386",
+    "label": 0,
+    "tokens": 31,
+    "correct_nll_sum": 141.1455535888672,
+    "flipped_nll_sum": 142.0467987060547
+  },
+  {
+    "id": "5966988",
+    "label": 1,
+    "tokens": 12,
+    "correct_nll_sum": 74.0576171875,
+    "flipped_nll_sum": 72.43856048583984
+  },
+  {
+    "id": "10191237",
+    "label": 1,
+    "tokens": 63,
+    "correct_nll_sum": 267.5740661621094,
+    "flipped_nll_sum": 268.529052734375
+  },
+  {
+    "id": "5390986",
+    "label": 0,
+    "tokens": 9,
+    "correct_nll_sum": 49.369876861572266,
+    "flipped_nll_sum": 48.97711944580078
+  },
+  {
+    "id": "3726441",
+    "label": 1,
+    "tokens": 7,
+    "correct_nll_sum": 31.787792205810547,
+    "flipped_nll_sum": 30.891572952270508
+  },
+  {
+    "id": "9115893",
+    "label": 0,
+    "tokens": 10,
+    "correct_nll_sum": 41.217864990234375,
+    "flipped_nll_sum": 43.974098205566406
+  },
+  {
+    "id": "9674293",
+    "label": 1,
+    "tokens": 13,
+    "correct_nll_sum": 42.60889434814453,
+    "flipped_nll_sum": 46.25484848022461
+  },
+  {
+    "id": "6874007",
+    "label": 0,
+    "tokens": 9,
+    "correct_nll_sum": 37.783348083496094,
+    "flipped_nll_sum": 39.72985076904297
+  },
+  {
+    "id": "10079114",
+    "label": 0,
+    "tokens": 48,
+    "correct_nll_sum": 211.7536163330078,
+    "flipped_nll_sum": 214.66513061523438
+  },
+  {
+    "id": "5562998",
+    "label": 1,
+    "tokens": 8,
+    "correct_nll_sum": 31.703100204467773,
+    "flipped_nll_sum": 31.815671920776367
+  },
+  {
+    "id": "8645868",
+    "label": 1,
+    "tokens": 16,
+    "correct_nll_sum": 62.29325866699219,
+    "flipped_nll_sum": 64.395751953125
+  },
+  {
+    "id": "9570830",
+    "label": 1,
+    "tokens": 21,
+    "correct_nll_sum": 122.67398071289062,
+    "flipped_nll_sum": 128.9386444091797
+  },
+  {
+    "id": "3453362",
+    "label": 1,
+    "tokens": 27,
+    "correct_nll_sum": 85.5740737915039,
+    "flipped_nll_sum": 88.82856750488281
+  },
+  {
+    "id": "7517202",
+    "label": 0,
+    "tokens": 12,
+    "correct_nll_sum": 46.449954986572266,
+    "flipped_nll_sum": 51.295677185058594
+  },
+  {
+    "id": "2442075",
+    "label": 0,
+    "tokens": 6,
+    "correct_nll_sum": 17.055438995361328,
+    "flipped_nll_sum": 20.8442325592041
+  },
+  {
+    "id": "9466826",
+    "label": 0,
+    "tokens": 15,
+    "correct_nll_sum": 66.8335952758789,
+    "flipped_nll_sum": 68.5178451538086
+  },
+  {
+    "id": "7467963",
+    "label": 0,
+    "tokens": 14,
+    "correct_nll_sum": 53.78815841674805,
+    "flipped_nll_sum": 53.46562957763672
+  },
+  {
+    "id": "8021871",
+    "label": 1,
+    "tokens": 63,
+    "correct_nll_sum": 252.8496856689453,
+    "flipped_nll_sum": 250.7949981689453
+  },
+  {
+    "id": "10231799",
+    "label": 1,
+    "tokens": 8,
+    "correct_nll_sum": 43.23918914794922,
+    "flipped_nll_sum": 40.45298385620117
+  },
+  {
+    "id": "4665309",
+    "label": 0,
+    "tokens": 23,
+    "correct_nll_sum": 80.74041748046875,
+    "flipped_nll_sum": 86.07418823242188
+  },
+  {
+    "id": "9339670",
+    "label": 1,
+    "tokens": 21,
+    "correct_nll_sum": 70.92182922363281,
+    "flipped_nll_sum": 72.03931427001953
+  },
+  {
+    "id": "10172961",
+    "label": 1,
+    "tokens": 56,
+    "correct_nll_sum": 228.54837036132812,
+    "flipped_nll_sum": 228.56370544433594
+  },
+  {
+    "id": "3539673",
+    "label": 0,
+    "tokens": 16,
+    "correct_nll_sum": 100.09989929199219,
+    "flipped_nll_sum": 101.50399780273438
+  },
+  {
+    "id": "7954405",
+    "label": 1,
+    "tokens": 34,
+    "correct_nll_sum": 154.09812927246094,
+    "flipped_nll_sum": 161.30198669433594
+  },
+  {
+    "id": "9636042",
+    "label": 0,
+    "tokens": 15,
+    "correct_nll_sum": 43.6162109375,
+    "flipped_nll_sum": 44.4659309387207
+  },
+  {
+    "id": "9133605",
+    "label": 0,
+    "tokens": 37,
+    "correct_nll_sum": 143.27529907226562,
+    "flipped_nll_sum": 146.30503845214844
+  },
+  {
+    "id": "5639927",
+    "label": 1,
+    "tokens": 14,
+    "correct_nll_sum": 41.0510368347168,
+    "flipped_nll_sum": 41.279052734375
+  },
+  {
+    "id": "3795819",
+    "label": 0,
+    "tokens": 7,
+    "correct_nll_sum": 16.98200225830078,
+    "flipped_nll_sum": 24.47361183166504
+  },
+  {
+    "id": "9603600",
+    "label": 1,
+    "tokens": 12,
+    "correct_nll_sum": 52.14835739135742,
+    "flipped_nll_sum": 54.675445556640625
+  },
+  {
+    "id": "1303961",
+    "label": 1,
+    "tokens": 17,
+    "correct_nll_sum": 56.875301361083984,
+    "flipped_nll_sum": 60.4235954284668
+  },
+  {
+    "id": "10004475",
+    "label": 0,
+    "tokens": 6,
+    "correct_nll_sum": 26.25379180908203,
+    "flipped_nll_sum": 28.95631980895996
+  },
+  {
+    "id": "9132399",
+    "label": 0,
+    "tokens": 7,
+    "correct_nll_sum": 27.873838424682617,
+    "flipped_nll_sum": 29.055891036987305
+  },
+  {
+    "id": "7739432",
+    "label": 1,
+    "tokens": 63,
+    "correct_nll_sum": 225.42013549804688,
+    "flipped_nll_sum": 234.40834045410156
+  },
+  {
+    "id": "9984954",
+    "label": 0,
+    "tokens": 19,
+    "correct_nll_sum": 72.85688781738281,
+    "flipped_nll_sum": 72.4130859375
+  },
+  {
+    "id": "9674055",
+    "label": 0,
+    "tokens": 10,
+    "correct_nll_sum": 58.54656982421875,
+    "flipped_nll_sum": 58.994449615478516
+  },
+  {
+    "id": "9852114",
+    "label": 1,
+    "tokens": 14,
+    "correct_nll_sum": 42.10942077636719,
+    "flipped_nll_sum": 42.75020217895508
+  },
+  {
+    "id": "369676",
+    "label": 0,
+    "tokens": 14,
+    "correct_nll_sum": 46.080509185791016,
+    "flipped_nll_sum": 50.018978118896484
+  },
+  {
+    "id": "8715883",
+    "label": 0,
+    "tokens": 16,
+    "correct_nll_sum": 69.2789306640625,
+    "flipped_nll_sum": 71.74063110351562
+  }
+]

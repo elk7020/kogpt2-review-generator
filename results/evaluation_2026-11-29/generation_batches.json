@@ -1,0 +1,142 @@
+[
+  {
+    "run": 1,
+    "sentiment": 1,
+    "seed": 1000,
+    "count": 5,
+    "seconds": 1.2035892000003514
+  },
+  {
+    "run": 1,
+    "sentiment": 0,
+    "seed": 1000,
+    "count": 5,
+    "seconds": 3.1463352000009763
+  },
+  {
+    "run": 2,
+    "sentiment": 1,
+    "seed": 1001,
+    "count": 5,
+    "seconds": 1.950694699999076
+  },
+  {
+    "run": 2,
+    "sentiment": 0,
+    "seed": 1001,
+    "count": 5,
+    "seconds": 2.154792700001053
+  },
+  {
+    "run": 3,
+    "sentiment": 1,
+    "seed": 1002,
+    "count": 5,
+    "seconds": 1.6305714000009175
+  },
+  {
+    "run": 3,
+    "sentiment": 0,
+    "seed": 1002,
+    "count": 5,
+    "seconds": 1.978766700000051
+  },
+  {
+    "run": 4,
+    "sentiment": 1,
+    "seed": 1003,
+    "count": 5,
+    "seconds": 1.3472070999996504
+  },
+  {
+    "run": 4,
+    "sentiment": 0,
+    "seed": 1003,
+    "count": 5,
+    "seconds": 2.1907043000010162
+  },
+  {
+    "run": 5,
+    "sentiment": 1,
+    "seed": 1004,
+    "count": 5,
+    "seconds": 1.5899843999995937
+  },
+  {
+    "run": 5,
+    "sentiment": 0,
+    "seed": 1004,
+    "count": 5,
+    "seconds": 4.208421299999827
+  },
+  {
+    "run": 6,
+    "sentiment": 1,
+    "seed": 1005,
+    "count": 5,
+    "seconds": 2.5010550999995758
+  },
+  {
+    "run": 6,
+    "sentiment": 0,
+    "seed": 1005,
+    "count": 5,
+    "seconds": 2.407793299998957
+  },
+  {
+    "run": 7,
+    "sentiment": 1,
+    "seed": 1006,
+    "count": 5,
+    "seconds": 2.1705555000007735
+  },
+  {
+    "run": 7,
+    "sentiment": 0,
+    "seed": 1006,
+    "count": 5,
+    "seconds": 2.7775732000009157
+  },
+  {
+    "run": 8,
+    "sentiment": 1,
+    "seed": 1007,
+    "count": 5,
+    "seconds": 1.858742299998994
+  },
+  {
+    "run": 8,
+    "sentiment": 0,
+    "seed": 1007,
+    "count": 5,
+    "seconds": 4.222345500000301
+  },
+  {
+    "run": 9,
+    "sentiment": 1,
+    "seed": 1008,
+    "count": 5,
+    "seconds": 1.4977563000011287
+  },
+  {
+    "run": 9,
+    "sentiment": 0,
+    "seed": 1008,
+    "count": 5,
+    "seconds": 1.1070489999983693
+  },
+  {
+    "run": 10,
+    "sentiment": 1,
+    "seed": 1009,
+    "count": 5,
+    "seconds": 1.7975193000002037
+  },
+  {
+    "run": 10,
+    "sentiment": 0,
+    "seed": 1009,
+    "count": 5,
+    "seconds": 2.4692189000015787
+  }
+]
