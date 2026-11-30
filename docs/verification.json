@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-30",
+  "python_syntax": "passed",
+  "generation_functions_match_original_ast": true,
+  "personal_absolute_paths_removed": true,
+  "generation_checks": [
+    {
+      "condition": 1,
+      "seed": 42,
+      "count": 5,
+      "matches_recorded_demo": true
+    },
+    {
+      "condition": 0,
+      "seed": 42,
+      "count": 5,
+      "matches_recorded_demo": true
+    }
+  ],
+  "training_rerun": false,
+  "full_evaluation_rerun": false
+}
