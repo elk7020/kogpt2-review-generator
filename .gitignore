@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+models/kogpt2_nsmc_model/
+*.safetensors
+*.bin
+*.pt
+*.pth
+results/latest/
+.DS_Store
+Thumbs.db
