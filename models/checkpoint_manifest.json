@@ -1,0 +1,26 @@
+{
+  "included": false,
+  "base_model": "skt/kogpt2-base-v2",
+  "files": {
+    "config.json": {
+      "bytes": 1196,
+      "sha256": "f01b89b6435283ab391c9104d267885b6035e3a9f5baf40c6a2916a2c3e7c946"
+    },
+    "generation_config.json": {
+      "bytes": 153,
+      "sha256": "133bc804a4dff41dd7667a6887425205d23c383a1dec9f34fc331acf03cfae77"
+    },
+    "model.safetensors": {
+      "bytes": 500671104,
+      "sha256": "bcf9c9a16ec4f95fa7edb08ced52fc0e5e021d28dd6efbaefd74aab708a11155"
+    },
+    "tokenizer.json": {
+      "bytes": 3469836,
+      "sha256": "d3644d714a4c86f8b2c056cff5d75f392f11ca1e7aa2a2cfff090adc2c6e71fe"
+    },
+    "tokenizer_config.json": {
+      "bytes": 297,
+      "sha256": "3fb1e64aeb19c3f156ad12c776959804271e129b5643ae58024fb198b3163d34"
+    }
+  }
+}
