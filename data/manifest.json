@@ -1,0 +1,14 @@
+{
+  "ratings_train.txt": {
+    "source": "https://raw.githubusercontent.com/e9t/nsmc/master/ratings_train.txt",
+    "rows": 150000,
+    "bytes": 14628807,
+    "sha256": "e03b7d14e9e41be8d464a28057cd25d7396c53e67aa7fd5f7e552c59b0ee2940"
+  },
+  "ratings_test.txt": {
+    "source": "https://raw.githubusercontent.com/e9t/nsmc/master/ratings_test.txt",
+    "rows": 50000,
+    "bytes": 4893335,
+    "sha256": "8ac9f64052f11dbf6ae0acb5e038f03d90a76f0eda7820cfb3a92d02edfcebda"
+  }
+}
